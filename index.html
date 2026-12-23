@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>snow life</title>
+    </head>
+    <body>
+        <header>WINTER SNOW LIFE</header>
+
+        <div id="playerprofile">
+            <h3>you</h3>
+            <div id="playerhead"></div>
+            <div id="playerbody"></div>
+            <div id="playerlefthand"></div>
+            <div id="playerrighthand"></div>
+            <div id="playerleftleg"></div>
+            <div id="playerrightleg"></div>
+        </div>
+
+        <div id="sidebtn">
+            <button id="openinventory" onclick="openinventory()">INVENTORY</button>
+            <button id="openprofile" onclick="openprofile()">PROFILE</button>
+            <button id="gohome">HOME</button>
+            <button id="openshop" onclick="openshop()">SHOP</button>
+        </div>
+
+        <div id="inventory">
+            <p>no item</p>
+        </div>
+
+        <div id="profilestats">
+            <p>coins: <span id="coins">50</span></p>
+            <p id="currentloc">current location: home</p>
+        </div>
+
+        <div id="shop">
+            <button id="shopbackbtn" onclick="closeshop()">&larr;</button>
+            <h3>shops</h3>
+        </div>
+
+        <div id="town">
+            <h3>the town</h3>
+            <button id="gototown">VISIT TOWN</button>
+        </div>
+
+        <div id="weatherstats">
+            <p>weather : snowy</p>
+            <p>temperature: -1 celcius (freezing)</p>
+        </div>
+
+        <div id="snowcontainer"></div>
+
+        <div id="towncontainer">
+            <div class="activity">
+                <h3>winter park</h3>
+                <p>build a snowman!</p>
+                <button onclick="startactivity('snowman')">build snowman</button>
+            </div>
+
+            <div class="activity">
+                <h3>frozen lake</h3>
+                <p>go ice skating</p>
+                <button onclick="startactivity('skate')">go skate</button>
+            </div>
+
+            <div class="activity"> 
+                <h3>snowy forest</h3>
+                <p>collect pinecones!</p>
+                <button onclick="startactivity('pinecone')">explore the forest and collect some pinecones</button>
+            </div>
+        </div>
+
+        <div id="townhouses">
+            <div class="townhouse">
+                <div class="townhousebody"><div class="window1"></div><div class="window2"></div><div class="door"></div></div>
+                <div class="townhouseroof"></div>
+            </div>
+        </div>
+
+        <div id=activityresult></div>
+
+        <script src="main.js"></script>
+    </body>
+</html>

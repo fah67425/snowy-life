@@ -1,0 +1,324 @@
+body {
+    background: lightblue;
+}
+
+header {
+    text-align: center;
+    font-size: 20px;
+    background: rgb(173, 65, 65);
+    color: white;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    height: 30px;
+}
+
+#playerprofile {
+    position: absolute;
+    left: 50%;
+    top: 10%;
+}
+
+#playerhead {
+    width: 60px;
+    height: 60px;
+    background: darkgreen;
+    border-radius: 50%;
+}
+
+#playerbody {
+    width: 100px;
+    height: 170px;
+    position: absolute;
+    left: -25%;
+    background: red;
+    border-radius: 10px;
+}
+
+#playerlefthand {
+    width: 20px;
+    height: 150px;
+    background: red;
+    position: absolute;
+    left: -60%;
+    transform: rotateZ(15deg);
+    border-radius: 10px;
+}
+
+#playerrighthand {
+    width: 20px;
+    height: 150px;
+    background: red;
+    position: absolute;
+    right: -80%;
+    transform: rotateZ(-15deg);
+    border-radius: 10px;
+}
+
+#playerleftleg {
+    width: 30px; 
+    height: 160px;
+    background: black;
+    position: absolute;
+    bottom: -276%;
+    border-radius: 10px;
+}
+
+#playerrightleg {
+    width: 30px;
+    height: 160px;
+    background: black;
+    position: absolute;
+    left: 80%;
+    bottom: -276%;
+    border-radius: 10px;
+}
+
+#sidebtn {
+    position: absolute;
+    top: 30%;
+    display: grid;
+    gap: 10px;
+    background: rgb(94, 216, 94);
+    padding: 14px 14px;
+    left: 0;
+    border-radius: 10px;
+    border: 2px solid violet;
+}
+
+#sidebtn button {
+    height: 30px;
+    background: violet;
+    border: 2px solid green;
+    border-radius: 10px;
+    transition: 0.3s;
+    outline: none;
+}
+
+#sidebtn button:hover {
+    transform: scale(1.3);
+}
+
+#inventory {
+    position: absolute;
+    bottom: 3%;
+    left: 50%;
+    background: black;
+    color: white;
+    padding: 14px;
+    display: none;
+}
+
+#profilestats {
+    position: absolute;
+    bottom: 47.5%;
+    left: 11%;
+    background: darkblue;
+    padding: 10px;
+    color: rgb(104, 233, 226);
+    font-family: Arial;
+    border-radius: 10px;
+    display: none;
+}
+
+.profileopen {
+    animation: profile 0.3s ease;
+}
+
+@keyframes profile {
+    0% {
+        opacity: 0%;
+        transform: scale(0.0) rotateZ(180deg);
+    }
+
+    10% {
+        opacity: 10%;
+        transform: scale(0.1) rotateZ(162deg);
+    }
+
+    20% {
+        opacity: 20%; 
+        transform: scale(0.2) rotateZ(144deg);
+    }
+
+    30% {
+        opacity: 30%;
+        transform: scale(0.3) rotateZ(126deg);
+    }
+
+    40% {
+        opacity: 40%;
+        transform: scale(0.4) rotateZ(108deg)
+    } 
+
+    50% {
+        opacity: 50%;
+        transform: scale(0.5) rotate(90deg);
+    }
+
+    60% {
+        opacity: 60%;
+        transform: scale(0.6) rotateZ(72deg);
+    }
+
+    70% {
+        opacity: 70%;
+        transform: scale(0.7) rotate(54deg);
+    }
+
+    80% {
+        opacity: 80%;
+        transform: scale(0.8) rotateZ(36deg);
+    }
+
+    90% {
+        opacity: 90%;
+        transform: scale(0.9) rotateZ(18deg);
+    }
+
+    100% {
+        opacity: 100%;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+#shop {
+    width: 80%;
+    height: 60%;
+    background: purple;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    color: white;
+    border-radius: 21px;
+    text-align: center;
+    display: none;
+}
+
+#shopbackbtn {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    width: 70px;
+    height: 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+#town {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    background: green;
+    color: lightblue;
+    padding: 5%;
+    border-radius: 21px;
+    border: 2px solid red;
+}
+
+#town button {
+    height: 40px;
+    width: 150px;
+    padding: 14px 14px;
+    background: lightcoral;
+    color: black;
+    border: none;
+    border-radius: 10px;
+}
+
+#weatherstats {
+    position: absolute;
+    right: 20px;
+    top: 10%;
+}
+
+#snowcontainer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10000;
+}
+
+.snowflake {
+    position: absolute;
+    top: -15px;
+    color: rgb(196, 171, 171);
+    opacity: 1;
+    animation: snowfall linear infinite;
+}
+
+/*@keyframes snowfall {
+    0% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(105vh);
+    }
+}*/
+
+#towncontainer {
+    position: absolute;
+    top: 5%;
+    display: none;
+    flex-direction: column;
+    gap: 30px;
+    left: 10%;
+}
+
+.activity {
+    background: snow;
+    padding: 15px;
+    border-radius: 21px;
+    width: 300px;
+}
+
+.townhousebody {
+    width: 150px;
+    height: 150px;
+    background: blue;
+    position: absolute;
+    bottom: 3%;
+    left: 3%;
+    border-radius: 10px;
+}
+
+.townhouseroof {
+    background: red;
+    position: absolute;
+    width: 200px;
+    height: 100px;
+    bottom: 20.5%;
+    left: 1%;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%); 
+}
+
+.window1 {
+    width: 30px;
+    height: 40px;
+    background: yellow;
+    position: absolute;
+    left: 15px;
+    top: 40px;
+}
+
+.window2 {
+    width: 30px;
+    height: 40px;
+    background: yellow;
+    position: absolute;
+    right: 15px;
+    top: 40px;
+}
+
+.door {
+    width: 25px;
+    height: 60px;
+    background: lightseagreen;
+    position: absolute;
+    bottom: 0;
+    left: 40%;
+}
